@@ -31,7 +31,7 @@ window.LOI_NHAN = {
   // Ông già Noel nhận điều ước của {em} rồi gửi về hộp thư của {anh}.
   // Lấy mã: vào web3forms.com, nhập địa chỉ mail muốn nhận, mã sẽ được gửi vào mail đó. Dán mã vào đây.
   // Để trống thì nút gửi sẽ mở tin nhắn để {em} nhắn thẳng cho {anh}.
-  khoaMail: '',
+  khoaMail: 'e9320459-d678-4c41-920a-cc40c4d89491',
   noelChao: 'Hô hô hô! {Em} ngoan lắm, ông biết mà. Nói ông nghe {em} ước gì nào.',
   noelNhan: 'Ông nhận được rồi. Ông đi báo cho {anh} ngay đây!'
 }
