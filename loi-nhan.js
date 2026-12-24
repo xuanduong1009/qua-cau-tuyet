@@ -33,5 +33,5 @@ window.LOI_NHAN = {
   // Để trống thì nút gửi sẽ mở tin nhắn để {em} nhắn thẳng cho {anh}.
   khoaMail: 'e9320459-d678-4c41-920a-cc40c4d89491',
   noelChao: 'Hô hô hô! {Em} ngoan lắm, ông biết mà. Nói ông nghe {em} ước gì nào.',
-  noelNhan: 'Ông nhận được rồi. Ông đi báo cho {anh} ngay đây!'
+  noelNhan: 'Ông nhận được rồi. Ông đi lo điều ước này ngay đây!'
 }
